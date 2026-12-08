@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local database files
+.medisync-data/
+
+# Environment secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/

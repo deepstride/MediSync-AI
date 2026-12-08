@@ -1,0 +1,6 @@
+{
+  "name": "MediSync AI",
+  "description": "Intelligent Medicine Supply-Chain & Inventory Platform for predicting stockouts, preventing expiry wastage, optimizing redistribution, and planning procurement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
